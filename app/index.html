@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dompet Keluarga — situs anggaran rumah tangga: catat pemasukan dan pengeluaran, pantau batas tiap pos belanja, dan lihat laporan keuangan keluarga dalam Rupiah.">
+  <title>Dompet Keluarga — Anggaran Rumah Tangga</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="Dompet Keluarga — Beranda">
+        <span class="brand-mark" aria-hidden="true">🏠</span>
+        <span class="brand-text">Dompet <strong>Keluarga</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#/" data-nav="">Beranda</a>
+        <a href="#/transaksi" data-nav="transaksi">Transaksi</a>
+        <a href="#/anggaran" data-nav="anggaran">Anggaran</a>
+        <a href="#/laporan" data-nav="laporan">Laporan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" aria-live="polite"></main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Dompet Keluarga</strong> — anggaran rumah tangga Keluarga Santoso, Jakarta Selatan. Data tersimpan di perangkatmu (localStorage) dan tidak dikirim ke mana pun.</p>
+      <p class="foot-note">Contoh data November 2026 · Semua angka dalam Rupiah (Rp) · Dibuat untuk keluarga Indonesia.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
